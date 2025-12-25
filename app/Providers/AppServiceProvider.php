@@ -19,6 +19,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        // Set Carbon locale application-wide to Indonesian
+        \Carbon\Carbon::setLocale('id');
     }
 }

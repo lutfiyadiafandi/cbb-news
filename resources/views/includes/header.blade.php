@@ -38,30 +38,10 @@
         <div class="container mx-auto px-4">
             <nav class="flex items-center justify-center">
                 <div class="flex items-center space-x-1">
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Beranda</a>
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Indonesia</a>
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Dunia</a>
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Bisnis</a>
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Teknologi</a>
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Olahraga</a>
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Hiburan</a>
-                    <a
-                        href="#"
-                        class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Kesehatan</a>
+                    <a href="/" class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Beranda</a>
+                    @foreach(\App\Models\NewsCategory::all() as $category)
+                    <a href="#" class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">{{ $category->title }}</a>
+                    @endforeach
                 </div>
             </nav>
         </div>

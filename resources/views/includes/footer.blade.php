@@ -21,17 +21,13 @@
             <div>
                 <ul class="flex gap-5">
                     <li>
-                        <a href="#" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">Politik</a>
+                        <a href="/" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">Beranda</a>
                     </li>
+                    @foreach(\App\Models\NewsCategory::all() as $category)
                     <li>
-                        <a href="#" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">Teknologi</a>
+                        <a href="#" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">{{ $category->title }}</a>
                     </li>
-                    <li>
-                        <a href="#" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">Olahraga</a>
-                    </li>
-                    <li>
-                        <a href="#" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">Bisnis</a>
-                    </li>
+                    @endforeach
                 </ul>
             </div>
 
