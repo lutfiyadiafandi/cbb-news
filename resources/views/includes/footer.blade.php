@@ -4,7 +4,7 @@
         <div class="flex flex-col gap-8">
             <!-- About -->
             <div>
-                <a href="/" class="flex items-center gap-2">
+                <a href="{{route('home')}}" class="flex items-center gap-2">
                     <div class="bg-black text-white px-2 py-1 font-bold text-3xl tracking-tight">
                         C
                     </div>
@@ -21,7 +21,7 @@
             <div>
                 <ul class="flex gap-5">
                     <li>
-                        <a href="/" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">Beranda</a>
+                        <a href="{{route('home')}}" class="text-sm font-semibold text-gray-800 transition hover:underline navlink">Beranda</a>
                     </li>
                     @foreach(\App\Models\NewsCategory::all() as $category)
                     <li>

@@ -19,7 +19,7 @@
     <!-- Logo Section - Centered -->
     <div class="container mx-auto px-4 py-6">
         <div class="flex justify-center">
-            <a href="/" class="flex items-center gap-2">
+            <a href="{{route('home')}}" class="flex items-center gap-2">
                 <div class="bg-black text-white px-2 py-1 font-bold text-3xl tracking-tight">
                     C
                 </div>
@@ -38,7 +38,7 @@
         <div class="container mx-auto px-4">
             <nav class="flex items-center justify-center">
                 <div class="flex items-center space-x-1">
-                    <a href="/" class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">Beranda</a>
+                    <a href="{{route('home')}}" class="nav-link px-6 py-4 text-sm text-gray-800 {{request()->is('/') ? 'border-b-2 border-gray-800 font-bold' : 'font-semibold'}}">Beranda</a>
                     @foreach(\App\Models\NewsCategory::all() as $category)
                     <a href="#" class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">{{ $category->title }}</a>
                     @endforeach

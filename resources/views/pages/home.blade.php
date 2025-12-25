@@ -10,7 +10,7 @@
             <div class="swiper-wrapper">
                 @foreach ($banners as $banner)
                 <div class="swiper-slide">
-                    <a href="#" class="block relative h-[500px] zoom-container">
+                    <a href="{{route('news.show', $banner->news->slug)}}" class="block relative h-[500px] zoom-container">
                         <img src="{{asset('storage/'. $banner->news->thumbnail)}}" alt="News" class="zoom-img w-full h-full object-cover">
                         <div class="absolute inset-0 gradient-overlay"></div>
                         <div class="absolute bottom-0 left-0 right-0 p-8 text-white">
@@ -50,17 +50,17 @@
     <div class="container mx-auto px-4">
         <div class="flex items-center justify-between mb-8">
             <h2 class="text-3xl font-bold">Berita Terbaru</h2>
-            <a
+            <!-- <a
                 href="#"
                 class="text-red-600 font-semibold hover:underline flex items-center">
                 Lihat Semua <i class="fas fa-arrow-right ml-2"></i>
-            </a>
+            </a> -->
         </div>
 
         <div
             class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             @foreach($news as $news)
-            <a href="#" class="block group">
+            <a href="{{route('news.show', $news->slug)}}" class="block group">
                 <article
                     class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
                     <div class="relative zoom-container aspect-[16/10]">
