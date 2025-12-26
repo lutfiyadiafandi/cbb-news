@@ -15,4 +15,9 @@ class NewsCategory extends Model
     {
         return $this->hasMany(News::class);
     }
+
+    public function scopeHasNews($query)
+    {
+        return $query->whereHas('news');
+    }
 }
