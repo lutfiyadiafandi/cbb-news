@@ -8,10 +8,6 @@
                     <a href="#" class="hover:underline text-gray-700">Masuk</a>
                     <a href="#" class="hover:underline text-gray-700">Daftar</a>
                 </div>
-                <div class="flex items-center space-x-4">
-                    <a href="#" class="hover:underline text-gray-700">Hubungi Kami</a>
-                    <a href="#" class="hover:underline text-gray-700">Tentang CBB</a>
-                </div>
             </div>
         </div>
     </div>
@@ -38,9 +34,11 @@
         <div class="container mx-auto px-4">
             <nav class="flex items-center justify-center">
                 <div class="flex items-center space-x-1">
-                    <a href="{{route('home')}}" class="nav-link px-6 py-4 text-sm text-gray-800 {{request()->is('/') ? 'border-b-2 border-gray-800 font-bold' : 'font-semibold'}}">Beranda</a>
+                    <a href="{{route('home')}}"
+                        class="nav-link px-6 py-4 text-sm text-gray-800 {{request()->is('/') ? 'border-b-2 border-gray-800 font-bold' : 'font-semibold'}}">Beranda</a>
                     @foreach(\App\Models\NewsCategory::all() as $category)
-                    <a href="#" class="nav-link px-6 py-4 text-sm font-semibold text-gray-800">{{ $category->title }}</a>
+                    <a href="{{route('news.category', $category->slug)}}"
+                        class="nav-link px-6 py-4 text-sm text-gray-800 {{request()->is($category->slug) ? 'border-b-2 border-gray-800 font-bold' : 'font-semibold'}}">{{ $category->title }}</a>
                     @endforeach
                 </div>
             </nav>

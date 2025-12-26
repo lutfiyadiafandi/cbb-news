@@ -21,11 +21,13 @@
             <div>
                 <ul class="flex gap-5">
                     <li>
-                        <a href="{{route('home')}}" class="text-sm font-semibold text-gray-800 transition hover:underline navlink">Beranda</a>
+                        <a href="{{route('home')}}"
+                            class="text-sm font-semibold text-gray-800 transition hover:underline navlink">Beranda</a>
                     </li>
                     @foreach(\App\Models\NewsCategory::all() as $category)
                     <li>
-                        <a href="#" class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">{{ $category->title }}</a>
+                        <a href="{{route('news.category', $category->slug)}}"
+                            class="text-sm font-semibold text-gray-800 hover:text-gray-500 transition hover:underline">{{ $category->title }}</a>
                     </li>
                     @endforeach
                 </ul>

@@ -8,9 +8,28 @@ body {
 }
 
 .category-badge {
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.5px;
+}
+/* Ekonomi (Orange) */
+.category-badge.ekonomi {
+    background-color: #c2410c; /* tengah gradasi */
+} /* Hiburan (Yellow) */
+.category-badge.hiburan {
+    background-color: #a16207; /* tengah gradasi */
+} /* Kesehatan (Tosca) */
+.category-badge.kesehatan {
+    background-color: #0d9488; /* tengah gradasi */
+} /* Olahraga (Green) */
+.category-badge.olahraga {
+    background-color: #15803d; /* tengah gradasi */
+} /* Politik (Red) */
+.category-badge.politik {
+    background-color: #991b1b; /* tengah gradasi */
+} /* Teknologi (Blue) */
+.category-badge.teknologi {
+    background-color: #1d4ed8; /* tengah gradasi */
 }
 
 /* Image Zoom Effect */
@@ -175,4 +194,76 @@ body {
     margin: 2rem 0;
     font-style: italic;
     color: #4b5563;
+}
+
+/* Category Banner Background with Image */
+.category-banner {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.category-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(220, 38, 38, 0.9) 0%,
+        rgba(153, 27, 27, 0.95) 100%
+    );
+}
+
+/* Different category colors - uncomment the one you want to use */
+.category-banner.ekonomi::before {
+    background: linear-gradient(
+        135deg,
+        rgba(234, 88, 12, 0.9) 0%,
+        rgba(194, 65, 12, 0.95) 100%
+    );
+}
+
+/* For Hiburan (Yellow) */
+.category-banner.hiburan::before {
+    background: linear-gradient(
+        135deg,
+        rgba(202, 138, 4, 0.9) 0%,
+        rgba(161, 98, 7, 0.95) 100%
+    );
+}
+
+/* For Kesehatan (Tosca/Greenish Cyan) */
+.category-banner.kesehatan::before {
+    background: linear-gradient(
+        135deg,
+        rgba(20, 184, 166, 0.9) 0%,
+        rgba(13, 148, 136, 0.95) 100%
+    );
+}
+
+/* For Olahraga (Green) */
+.category-banner.olahraga::before {
+    background: linear-gradient(
+        135deg,
+        rgba(22, 163, 74, 0.9) 0%,
+        rgba(21, 128, 61, 0.95) 100%
+    );
+}
+
+/* For Politik (Red) */
+.category-banner.politik::before {
+    background: linear-gradient(
+        135deg,
+        rgba(220, 38, 38, 0.9) 0%,
+        rgba(153, 27, 27, 0.95) 100%
+    );
+}
+
+/* For Teknologi (Blue) */
+.category-banner.teknologi::before {
+    background: linear-gradient(
+        135deg,
+        rgba(37, 99, 235, 0.9) 0%,
+        rgba(29, 78, 216, 0.95) 100%
+    );
 }

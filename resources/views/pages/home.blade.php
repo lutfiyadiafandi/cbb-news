@@ -14,7 +14,7 @@
                         <img src="{{asset('storage/'. $banner->news->thumbnail)}}" alt="News" class="zoom-img w-full h-full object-cover">
                         <div class="absolute inset-0 gradient-overlay"></div>
                         <div class="absolute bottom-0 left-0 right-0 p-8 text-white">
-                            <span class="category-badge bg-red-600 px-3 py-1 rounded uppercase">
+                            <span class="category-badge px-3 py-2 rounded uppercase {{$banner->news->newsCategory->slug}}">
                                 {{$banner->news->newsCategory->title}}
                             </span>
                             <h1 class="text-3xl md:text-4xl font-bold mt-4 mb-3 leading-tight">
@@ -71,7 +71,7 @@
                         <div
                             class="absolute inset-0 gradient-overlay"></div>
                         <span
-                            class="absolute top-3 right-3 category-badge bg-purple-600 text-white px-3 py-1 rounded uppercase">{{$news->newsCategory->title}}</span>
+                            class="absolute top-3 right-3 category-badge text-white px-3 py-1 rounded uppercase {{$news->newsCategory->slug}}">{{$news->newsCategory->title}}</span>
 
                         <!-- Content Inside Image -->
                         <div

@@ -9,8 +9,8 @@
         <div class="max-w-3xl mx-auto">
             <!-- Category Badge -->
             <div class="mb-4">
-                <a href="/category/politik" class="inline-block">
-                    <span class="category-badge bg-red-600 text-white px-4 py-2 rounded uppercase">
+                <a href="{{route('news.category', $news->newsCategory->slug)}}" class="inline-block">
+                    <span class="category-badge text-white px-4 py-2 rounded uppercase {{$news->newsCategory->slug}}">
                         {{$news->newsCategory->title}}
                     </span>
                 </a>
