@@ -111,7 +111,7 @@
             </h2>
             <a
                 href="{{route('news.category', $category->slug)}}"
-                class="text-red-600 font-semibold hover:underline flex items-center">
+                class="text-gray-800 font-semibold hover:underline flex items-center">
                 Lihat Semua {{$category->title}}
                 <i class=" fas fa-arrow-right ml-2"></i>
             </a>

@@ -5,8 +5,7 @@
         <div class="container mx-auto px-4">
             <div class="flex items-center justify-between h-10 text-xs">
                 <div class="flex items-center space-x-4">
-                    <a href="#" class="hover:underline text-gray-700">Masuk</a>
-                    <a href="#" class="hover:underline text-gray-700">Daftar</a>
+                    <a href="{{ url('/admin') }}" class="hover:underline text-gray-700">Masuk</a>
                 </div>
             </div>
         </div>
